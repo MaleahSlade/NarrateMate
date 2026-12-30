@@ -20,17 +20,7 @@ function TextInput({
       onChange={handleChange}
       placeholder={placeholder}
 
-      style={{
-        width: '750px',
-        height: '300px',
-        textAlign: 'left',
-        margin: '0 auto',
-        display: 'block',
-        padding: '12px',
-        boxSizing: 'border-box',
-
-      }}
-
+      aria-label="Your text"
     />
 
   );
